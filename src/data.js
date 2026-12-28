@@ -71,7 +71,7 @@ export const experience = [
     stack: ['Python', 'FastAPI', 'OpenAI GPT-5.1', 'Azure AI Search', 'Azure Blob', 'Azure Functions', 'Tree-sitter', 'React', 'Vite'],
   },
   {
-    role: 'Undergraduate Researcher (Independent Project, for credit)',
+    role: 'Independent Project (IP), for credit',
     org: 'SBI Lab, IIIT-Delhi × AIIMS New Delhi',
     when: 'May 2026 — Jul 2026',
     project: 'Multimodal Brain Tumour MRI Analysis',
