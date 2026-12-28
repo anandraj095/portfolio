@@ -118,6 +118,7 @@ function About() {
     <Section id="about" index={1} title="About" kicker="Academic timeline, interests and toolkit">
       <div className="about-grid">
         <div>
+          <img className="portrait" src={profile.photo} alt={profile.name} width="220" height="282" loading="lazy" />
           {about.paragraphs.map((p) => <p key={p.slice(0, 20)} className="prose">{p}</p>)}
           <h3 className="sub">Interests</h3>
           <div className="chips">
