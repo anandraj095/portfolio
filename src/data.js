@@ -31,7 +31,7 @@ export const about = {
       when: '2022 — 2024',
       what: 'Class XII (PCM), CBSE',
       where: 'Siddhartha Public School, Delhi',
-      note: '89.6%',
+      note: '91.5% (English, Physics, Chemistry, Maths)',
     },
     {
       when: '2016 — 2022',
