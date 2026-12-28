@@ -70,6 +70,21 @@ export const experience = [
     ],
     stack: ['Python', 'FastAPI', 'OpenAI GPT-5.1', 'Azure AI Search', 'Azure Blob', 'Azure Functions', 'Tree-sitter', 'React', 'Vite'],
   },
+  {
+    role: 'Undergraduate Researcher (Independent Project, for credit)',
+    org: 'SBI Lab, IIIT-Delhi × AIIMS New Delhi',
+    when: 'May 2026 — Jul 2026',
+    project: 'Multimodal Brain Tumour MRI Analysis',
+    team: 'Advisors: Prof. Anubha Gupta (IIIT-Delhi), Dr. Ajay Garg (AIIMS) · Grade A',
+    code: 'https://github.com/anandraj095/brain-tumor',
+    points: [
+      'Working with clinicians at AIIMS, built an end-to-end Python pipeline for a clinical 3T brain-tumour protocol: DICOM→BIDS curation, bias-field correction, HD-BET skull stripping and ANTs/FSL co-registration of 8 MRI sequences.',
+      'Implemented DSC perfusion quantification from first principles — arterial-input-function detection, contrast-leakage correction and SVD deconvolution — producing rCBV, rCBF, MTT and Tmax blood-flow maps.',
+      'Validated the full pipeline on a synthetic MRI phantom with known ground truth: brain-mask Dice 0.977, sub-millimetre registration error, voxel-wise rCBV correlation r = 0.90.',
+      'That validation exposed silent bugs I fixed (registration error 18 mm → 0.5 mm); added fault tolerance, QC reports, 14 unit tests and CI, and kept patient identifiers out of version control.',
+    ],
+    stack: ['Python', 'NumPy', 'ANTs', 'FSL', 'HD-BET', 'DICOM / NIfTI / BIDS', 'pytest', 'GitHub Actions'],
+  },
 ]
 
 export const projects = [
@@ -84,18 +99,6 @@ export const projects = [
       'Fine-tuned for motor and mass variation; 8 of 8 logged real flights completed.',
     ],
     stack: ['PyTorch', 'RL', 'CUDA', 'Simulation'],
-  },
-  {
-    title: 'Brain Tumor MRI Analysis Pipeline',
-    when: 'May 2026 — Jul 2026',
-    meta: 'SBI Lab, IIIT-Delhi × AIIMS Delhi · Grade A',
-    link: 'https://github.com/anandraj095/brain-tumor',
-    points: [
-      'Fault-tolerant Python pipeline that aligns 8 MRI scan types to a common reference and computes blood-flow maps.',
-      '22 of 22 checks passed on synthetic patients with known answers; 14 unit tests in CI.',
-      'Found silent bugs that way and cut one alignment error from 18 mm to 0.5 mm.',
-    ],
-    stack: ['Python', 'ANTs', 'FSL', 'NIfTI', 'CI'],
   },
   {
     title: 'Medical Report Processing System',

@@ -136,6 +136,7 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
 /* Experience & projects */
 .exp-head { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 8px; }
 .exp h3 { font-size: 1.25rem; }
+.exp + .exp { margin-top: 22px; }
 .points { padding-left: 18px; margin: 14px 0 18px; color: #c9c7c2; }
 .points li { margin-bottom: 8px; }
 .points li::marker { color: var(--accent); }
