@@ -1,12 +1,11 @@
 import { useEffect, useState } from 'react'
 import {
-  profile, about, skills, experience, pipeline, genaiConcepts, projects, awards,
+  profile, about, skills, experience, projects, awards,
 } from './data.js'
 
 const NAV = [
   ['about', 'About'],
   ['experience', 'Experience'],
-  ['genai', 'GenAI'],
   ['projects', 'Projects'],
   ['awards', 'Awards'],
   ['contact', 'Contact'],
@@ -91,7 +90,7 @@ function Hero() {
         </h1>
         <p className="lead">{profile.intro}</p>
         <div className="cta">
-          <a className="btn" href="#genai">View GenAI work</a>
+          <a className="btn" href="#projects">View projects</a>
           <a className="btn btn-ghost" href="#contact">Reach out</a>
           <a className="link" href={profile.github} target="_blank" rel="noreferrer">GitHub ↗</a>
           <a className="link" href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
@@ -176,49 +175,9 @@ function Experience() {
   )
 }
 
-function GenAI() {
-  return (
-    <Section
-      id="genai"
-      index={3}
-      title="Featured: Repo-to-Doc"
-      kicker="An AI-powered code documentation generator — and the generative-AI ideas inside it"
-    >
-      <p className="prose wide">
-        Point it at a GitHub repository or ZIP and it reads the code, understands its structure,
-        and has an LLM write project, architecture, module, API, setup, usage and dependency
-        documentation. Then it does the important part: it checks that every file, function and
-        endpoint the model mentions actually exists, and makes the model fix it when it doesn't.
-      </p>
-
-      <ol className="pipeline">
-        {pipeline.map((p, i) => (
-          <li key={p.step}>
-            <span className="step-num">{String(i + 1).padStart(2, '0')}</span>
-            <strong>{p.step}</strong>
-            <span>{p.detail}</span>
-          </li>
-        ))}
-      </ol>
-
-      <h3 className="sub">GenAI concepts in this project</h3>
-      <div className="concepts">
-        {genaiConcepts.map((c) => (
-          <article className="card concept" key={c.name}>
-            <h4>{c.name}</h4>
-            <p className="what">{c.what}</p>
-            <p className="how"><span className="accent">In Repo-to-Doc →</span> {c.how}</p>
-            <code>{c.where}</code>
-          </article>
-        ))}
-      </div>
-    </Section>
-  )
-}
-
 function Projects() {
   return (
-    <Section id="projects" index={4} title="Selected Projects">
+    <Section id="projects" index={3} title="Selected Projects">
       <div className="projects">
         {projects.map((p) => (
           <article className="card project" key={p.title}>
@@ -239,7 +198,7 @@ function Projects() {
 
 function Awards() {
   return (
-    <Section id="awards" index={5} title="Awards & Achievements">
+    <Section id="awards" index={4} title="Awards & Achievements">
       <div className="awards">
         {awards.map((a) => (
           <div className="card award" key={a.title}>
@@ -282,7 +241,7 @@ function Contact() {
   }
 
   return (
-    <Section id="contact" index={6} title="Contact" kicker="Open to internships, research and interesting problems">
+    <Section id="contact" index={5} title="Contact" kicker="Open to internships, research and interesting problems">
       <div className="contact-grid">
         <div>
           <p className="prose">
@@ -321,7 +280,6 @@ export default function App() {
         <Hero />
         <About />
         <Experience />
-        <GenAI />
         <Projects />
         <Awards />
         <Contact />
