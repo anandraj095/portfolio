@@ -163,8 +163,9 @@ function Experience() {
             <span className="when">{e.when}</span>
           </div>
           <p className="muted">
-            {e.project} · {e.team} ·{' '}
-            <a href={e.certificate} target="_blank" rel="noreferrer">Certificate ↗</a>
+            {[e.project, e.team].filter(Boolean).join(' · ')}
+            {e.certificate && <> · <a href={e.certificate} target="_blank" rel="noreferrer">Certificate ↗</a></>}
+            {e.code && <> · <a href={e.code} target="_blank" rel="noreferrer">Code ↗</a></>}
           </p>
           <ul className="points">
             {e.points.map((p) => <li key={p.slice(0, 24)}>{p}</li>)}
