@@ -123,10 +123,6 @@ export const projects = [
 ]
 
 export const awards = [
-  {
-    title: 'Kaggle course competition',
-    detail: 'Team of 4, Nov 2026 — public score from a 0.008 baseline to 0.992. Wrote the model-fitting pipeline and two of the four text parsers.',
-  },
   { title: "Google's The Big Code 2026", detail: 'Cleared the qualifier round of the coding contest.' },
   { title: 'JEE Advanced & JEE Main 2024', detail: 'Qualified among over one million candidates nationwide.' },
 ]
