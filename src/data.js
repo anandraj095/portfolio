@@ -12,6 +12,7 @@ export const profile = {
   github: 'https://github.com/anandraj095',
   linkedin: 'https://www.linkedin.com/in/anand-raj-20b8b8324',
   resume: '/Anand_Raj_Resume.pdf',
+  photo: '/anand.jpg', // replace public/anand.jpg to change the photo
 }
 
 export const about = {
